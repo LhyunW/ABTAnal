@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<App_Setting>
+	<Graph_Set_RealTime>
+		<Grid_Use>TRUE</Grid_Use>
+		<Volt_Min>-1</Volt_Min>
+		<Volt_Max>-1</Volt_Max>
+		<Volt_Color_R>0</Volt_Color_R>
+		<Volt_Color_G>128</Volt_Color_G>
+		<Volt_Color_B>255</Volt_Color_B>
+		<Curr_Min>-1</Curr_Min>
+		<Curr_Max>-1</Curr_Max>
+		<Curr_Color_R>255</Curr_Color_R>
+		<Curr_Color_G>128</Curr_Color_G>
+		<Curr_Color_B>64</Curr_Color_B>
+		<Capa_Min>-1</Capa_Min>
+		<Capa_Max>-1</Capa_Max>
+		<Capa_Color_R>128</Capa_Color_R>
+		<Capa_Color_G>0</Capa_Color_G>
+		<Capa_Color_B>255</Capa_Color_B>
+	</Graph_Set_RealTime>
+
+	<App_Set_Path>
+		<Data_Path_Use>FALSE</Data_Path_Use>
+		<Data_Path></Data_Path>
+	</App_Set_Path>
+</App_Setting>

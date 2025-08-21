@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?>
+<App_Setting>
+  <Graph_Set_RealTime>
+    <Grid_Use>True</Grid_Use>
+    <Volt_Min>10</Volt_Min>
+    <Volt_Max>15</Volt_Max>
+    <Volt_Color_R>0</Volt_Color_R>
+    <Volt_Color_G>64</Volt_Color_G>
+    <Volt_Color_B>128</Volt_Color_B>
+    <Curr_Min>-3</Curr_Min>
+    <Curr_Max>4</Curr_Max>
+    <Curr_Color_R>255</Curr_Color_R>
+    <Curr_Color_G>128</Curr_Color_G>
+    <Curr_Color_B>64</Curr_Color_B>
+    <Capa_Min>-1</Capa_Min>
+    <Capa_Max>3</Capa_Max>
+    <Capa_Color_R>0</Capa_Color_R>
+    <Capa_Color_G>128</Capa_Color_G>
+    <Capa_Color_B>128</Capa_Color_B>
+  </Graph_Set_RealTime>
+  <App_Set_Path>
+    <Data_Path_Use>True</Data_Path_Use>
+    <Data_Path>C:\Work\ABT\SourceCode\ABT\ABT\bin\Debug\Data</Data_Path>
+  </App_Set_Path>
+</App_Setting>
